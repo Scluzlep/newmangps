@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/Kotlin-2.4.21-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin 2.4" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202024.10.01-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Compose BOM" />
   <img src="https://img.shields.io/badge/UI-Material%203-4285F4?style=flat-square" alt="Material 3" />
-  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License MIT" />
+  <img src="https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square" alt="License MITNC-1.0" />
 </p>
 
 纽曼（Newsmy）GPS 定位器第三方 Android 客户端，基于 **Jetpack Compose** 与 **Material 3** 开发，目标 SDK 为 36。
